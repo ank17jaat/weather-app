@@ -12,7 +12,7 @@ document.getElementById("getWeather").addEventListener("click", function () {
         .then((data) => {
             console.log(data);  // log for debugging
             document.getElementById("result").innerHTML = `
-                <h3>${data.name}</h3>
+                <h1>${data.name}</h1>
                 <p>Temperature: ${data.main.temp} ℃</p>
                 <p>Condition: ${data.weather[0].description}</p>
             `;
